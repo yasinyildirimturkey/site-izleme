@@ -24,3 +24,4 @@ flamantyou.com | https://www.flamantyou.com/ | 200
 api.flamantyou.com | https://api.flamantyou.com/ | canli
 panelde.com | https://panelde.com/ | 200
 abmbodrum.com | https://abmbodrum.com/ | 200
+bodrumcetinemlak.com | https://bodrumcetinemlak.com/ | 200
