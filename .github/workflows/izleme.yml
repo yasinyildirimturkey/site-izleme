@@ -1,0 +1,45 @@
+name: site-izleme
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      deneme:
+        description: "Deneme bildirimi ac"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: izleme
+  cancel-in-progress: false
+
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Siteleri yokla
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DENEME: ${{ inputs.deneme || 'false' }}
+        run: bash yokla.sh
+
+      # Acik depoda 60 gun hareket olmazsa GitHub zamanlanmis isi kapatir; 45 gunde bir bos commit atar.
+      - name: Depoyu canli tut
+        run: |
+          son=$(git log -1 --format=%ct)
+          if [ $(( ($(date +%s) - son) / 86400 )) -ge 45 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "canli tut"
+            git push
+          fi

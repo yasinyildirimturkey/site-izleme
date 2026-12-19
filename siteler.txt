@@ -1,0 +1,26 @@
+# ad | adres | kural
+# kural: 200 = tam 200 donmeli; canli = 500'un altinda her yanit (sunucu ayakta) yeter
+kglex.com | https://www.kglex.com/ | 200
+api.kglex.com | https://api.kglex.com/api/health | 200
+haritaplan.com | https://haritaplan.com/ | 200
+api.haritaplan.com | https://api.haritaplan.com/health | 200
+acikellaw.com | https://acikellaw.com/ | 200
+api.acikellaw.com | https://api.acikellaw.com/api/health | 200
+tarihisamatyamezecisi.com | https://www.tarihisamatyamezecisi.com/ | 200
+api.tarihisamatyamezecisi.com | https://api.tarihisamatyamezecisi.com/api/health | 200
+kenangumusten.com | https://kenangumusten.com/ | 200
+api.kenangumusten.com | https://api.kenangumusten.com/api/health | 200
+ysnsoft.com | https://ysnsoft.com/ | 200
+api.ysnsoft.com | https://api.ysnsoft.com/ | 200
+patiotel.ysnsoft.com | https://patiotel.ysnsoft.com/ | 200
+exeterrecoveryservices.co.uk | https://exeterrecoveryservices.co.uk/ | 200
+api.exeterrecoveryservices.co.uk | https://api.exeterrecoveryservices.co.uk/ | 200
+dmyacht.com | https://dmyacht.com/ | 200
+api.dmyacht.com | https://api.dmyacht.com/ | canli
+kaufweg.com | https://kaufweg.com/ | 200
+beta.kaufweg.com | https://beta.kaufweg.com/ | 200
+api.kaufweg.com | https://api.kaufweg.com/health | 200
+flamantyou.com | https://www.flamantyou.com/ | 200
+api.flamantyou.com | https://api.flamantyou.com/ | canli
+panelde.com | https://panelde.com/ | 200
+abmbodrum.com | https://abmbodrum.com/ | 200
